@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.169"
+  version "0.70.170"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.169/arugula-0.70.169-x86_64-apple-darwin.tar.gz"
-      sha256 "153e18756f7d69594e925d9d73ba86024b0affba970b99b384cb92aa53fc7dc8"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-x86_64-apple-darwin.tar.gz"
+      sha256 "0d93487a9a0b7bc27ee042f3e71419767433a36ab2a07bafcc3ecf9e9525f2b9"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.169/arugula-0.70.169-aarch64-apple-darwin.tar.gz"
-      sha256 "7cac0c4c0ba19ed8d7be82da842847848ddd49d1f3dc6006cfd4f0604aa1a9df"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-aarch64-apple-darwin.tar.gz"
+      sha256 "4d8fab7e378b78021ee5de3ec99dfdc2eac3bed855203cb2ed018c2d47579d6e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.169/arugula-0.70.169-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1527f20b129957ed1285943676e70812ed2807e7cfdfdb85d86db1beb9b2ff7a"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2ef79ac5f1f890662dd11fa1289febedf3ef53952a7cf11c8c141dcc9580d8c3"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.169/arugula-0.70.169-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "72e5b36046279f1e8091919c2d8eebc75a86ccbeb4e956b8d5058048f92f1a0a"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "11de4b66d7131c9a888d949160a33519e69cceed9fab102fb2339b01da04f30f"
     end
   end
 
