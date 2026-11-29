@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.170"
+  version "0.70.171"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-x86_64-apple-darwin.tar.gz"
-      sha256 "0d93487a9a0b7bc27ee042f3e71419767433a36ab2a07bafcc3ecf9e9525f2b9"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.171/arugula-0.70.171-x86_64-apple-darwin.tar.gz"
+      sha256 "4a2806d097b0bf24c4cdc0d752d7663c57ca0b159d7e22ea419efc4af74e1db6"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-aarch64-apple-darwin.tar.gz"
-      sha256 "4d8fab7e378b78021ee5de3ec99dfdc2eac3bed855203cb2ed018c2d47579d6e"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.171/arugula-0.70.171-aarch64-apple-darwin.tar.gz"
+      sha256 "e2e592fef4b3bea2144162e6feeebd5fb2d4d646c2ead11ed40a4dfba00c8e60"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2ef79ac5f1f890662dd11fa1289febedf3ef53952a7cf11c8c141dcc9580d8c3"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.171/arugula-0.70.171-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6955e20b3caef38bf6768bc17280fd665fea4f98e2e49e477c8b593d3972b488"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.170/arugula-0.70.170-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "11de4b66d7131c9a888d949160a33519e69cceed9fab102fb2339b01da04f30f"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.171/arugula-0.70.171-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f482f6931a6db37afd9a12b55b8c5aec8ed081eeeb1ec880cfe65f5b2b401a36"
     end
   end
 
