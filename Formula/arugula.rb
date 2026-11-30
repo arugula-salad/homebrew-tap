@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.180"
+  version "0.70.181"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.180/arugula-0.70.180-x86_64-apple-darwin.tar.gz"
-      sha256 "1f0b6e45e90daff3ce35b4752df07eb8fcac90d7b58e637e6b335b1179abb3c2"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.181/arugula-0.70.181-x86_64-apple-darwin.tar.gz"
+      sha256 "0715888149de450c492ad655867651188ee84517fa30e429fb7c53cf1eb96795"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.180/arugula-0.70.180-aarch64-apple-darwin.tar.gz"
-      sha256 "f89f581397756997b6f9f645b7ff37100a3f2aef3dde226cc227269b749efb26"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.181/arugula-0.70.181-aarch64-apple-darwin.tar.gz"
+      sha256 "b2c38a7e1a0c67bfa89b6a028e8fa2a295b4382fd55d5e0292de64b3ebf93ae7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.180/arugula-0.70.180-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5a24022f5695fe7b984c31a7d9304b6cbd75301e0af33ffa3e39d0c28c45d73f"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.181/arugula-0.70.181-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c0563c21a6bf2c4a4cdfd7bfb256f10a310acdc07e86d40a65259bd11c388e0e"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.180/arugula-0.70.180-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e22ac4cfbd33247e8986bf86b519a7393c6b919fc6ed5b68a85291ed89cb2e95"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.181/arugula-0.70.181-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5ea82ba0ab4664cbf1d00827c38a7523d6d0e2902c1ece2d557a52c373bcc20f"
     end
   end
 
