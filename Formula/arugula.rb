@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.199"
+  version "0.70.200"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.199/arugula-0.70.199-x86_64-apple-darwin.tar.gz"
-      sha256 "223c1ba92ee02b936f67fc7ecd3a153632345a5111926f97c4e2c44940709f59"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.200/arugula-0.70.200-x86_64-apple-darwin.tar.gz"
+      sha256 "be129330209008ff66582a22f1f63bc0244582bcbd69a612f5e51f026a15b05b"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.199/arugula-0.70.199-aarch64-apple-darwin.tar.gz"
-      sha256 "bd60cb186ea4c543d72538996b7793b994378cd70c81825ef2ab171825d5065a"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.200/arugula-0.70.200-aarch64-apple-darwin.tar.gz"
+      sha256 "b459ad6672660555a62814628b4df0fa55973ed7fa4d064f4f7f0b6cfe973e7e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.199/arugula-0.70.199-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c38bc2652e3e4063c207278de6d97c3d6e2105cacbf17bb7c757adc0142e2b4b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.200/arugula-0.70.200-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a98dddf4cc81d7e2fa7d3ed5d2ebd36354a0c355df0e97ff95f2b839565e8759"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.199/arugula-0.70.199-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4cb2aefdca1d7046238ffc23cf69debd19991ea3310aa23dde8d7008b91dd87d"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.200/arugula-0.70.200-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f91529a8fffabdcc8d815eb1d17258e4f3a98237bc821da19ac7d4673d1d2b33"
     end
   end
 
