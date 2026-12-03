@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.216"
+  version "0.70.217"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.216/arugula-0.70.216-x86_64-apple-darwin.tar.gz"
-      sha256 "118c366f7320d85c8a4269572cb4fde18a5b7ad007dc36c79f12d7884e3cca93"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.217/arugula-0.70.217-x86_64-apple-darwin.tar.gz"
+      sha256 "6e4b78b69ce6b0c85dd4859d37604b3444fdb03374fa705d36ff885a8a447f96"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.216/arugula-0.70.216-aarch64-apple-darwin.tar.gz"
-      sha256 "bb29cab7af9e89b41496b62bf49e5bbfefa0fc3a47087a76ae68158d65c21395"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.217/arugula-0.70.217-aarch64-apple-darwin.tar.gz"
+      sha256 "ba1a2556da4e3bdeef90d2eef9f96910c5fd8b903030e08e13bc891410cc186d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.216/arugula-0.70.216-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "135d0d55200a76bba3f3a5cdd85be4a380598a48109bf9352315cd96d98a4bd4"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.217/arugula-0.70.217-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3ee12c252fdd6b42ee5535729271a465b31487b676e94c77c54eaf82f0406998"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.216/arugula-0.70.216-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5a4d6b4148928d23b83fa9177fd0f152b305bc52d42c3efb08e7acd7a94b11e3"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.217/arugula-0.70.217-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3a2e255914cfe640ed5ebddb8eeb35481ea946e0cc8c12320f5515c93a5cb19e"
     end
   end
 
