@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.258"
+  version "0.70.259"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.258/arugula-0.70.258-x86_64-apple-darwin.tar.gz"
-      sha256 "294546ca100acc3ac413af2df82b285ede39f7d46891b435ba644f7e493b08cc"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.259/arugula-0.70.259-x86_64-apple-darwin.tar.gz"
+      sha256 "4ab2cb16e8ea7f14cf9cea56d281739a2f80057509b0f89504599c3e8ae46dbe"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.258/arugula-0.70.258-aarch64-apple-darwin.tar.gz"
-      sha256 "be6d81853603d938d20fc9dfcb02824e5d19c16b7e3f704c1bee87a6ced1cd1e"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.259/arugula-0.70.259-aarch64-apple-darwin.tar.gz"
+      sha256 "778dd083123b3de99f31c4f5499f147dbc0d3a716a9dd6bc7ace9b01d6648fc7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.258/arugula-0.70.258-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f12b286d833d500f1ac6f01d32093899e22671ead97212bc0b981c0fc0ccaa8b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.259/arugula-0.70.259-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5f2cea73ea27dc037af21e32f46a82b010768b07daafa342598b1493e06d8900"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.258/arugula-0.70.258-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "91baf3effbd17229f8a245100acfde9d89d2c3135c9b63624c0d2d45d41cae3e"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.259/arugula-0.70.259-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "05be6e722d4c4cc201eef78ed727f24a0940a6850fc3da6400e19896cfc4a59f"
     end
   end
 
