@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.268"
+  version "0.70.269"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.268/arugula-0.70.268-x86_64-apple-darwin.tar.gz"
-      sha256 "b576504e3f35f9fcb5d68e764eb0d29aa82e3b2fe63dbb295d0fe1b19699df9e"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.269/arugula-0.70.269-x86_64-apple-darwin.tar.gz"
+      sha256 "e6ce29acb1a489f83a52762fa0ce039706fc421e7d76ea5cfbcb2f2bc06be3dc"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.268/arugula-0.70.268-aarch64-apple-darwin.tar.gz"
-      sha256 "eb2a895046beaa3f165d24a81944ad60ab7e303f312062491bf1949ca24356ba"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.269/arugula-0.70.269-aarch64-apple-darwin.tar.gz"
+      sha256 "5568cf751d4247b201687d282dc57dcd8bc94fb9f76dbd4d2342bfb02b139e75"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.268/arugula-0.70.268-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d3e3704b18fba624d565bb17876980c4e61ad8e5b839a61c5f9da76dc00bf38e"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.269/arugula-0.70.269-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "01333c2e3d3394bfcf963103685462234c5076a4fddb88d9adcf70bc66aa4235"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.268/arugula-0.70.268-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1457a6f75ddb9472883654e8edacd4d9b06d0c9e325aa5a368541800c479853a"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.269/arugula-0.70.269-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "760e319f3c1081b852d7eff10169b7f55710964155b15f182b3041481d23159b"
     end
   end
 
