@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.264"
+  version "0.70.265"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.264/arugula-0.70.264-x86_64-apple-darwin.tar.gz"
-      sha256 "571b9e63b87f29c4fff3d4f51bfd8b174c083a5e970e6a918968b79c6dc4c956"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.265/arugula-0.70.265-x86_64-apple-darwin.tar.gz"
+      sha256 "96bdd13b09bc1d5a7920bc2eefc1e2681fb5e8cf504b4250816e22161c3ecc26"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.264/arugula-0.70.264-aarch64-apple-darwin.tar.gz"
-      sha256 "126252cab940d4183adc75e922383fa2798a9900bd4046ec3e131f19fd1f44b2"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.265/arugula-0.70.265-aarch64-apple-darwin.tar.gz"
+      sha256 "7b9643d25a9db58e52e976315f959cf864469694d649a819aa1b12e7eab9a681"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.264/arugula-0.70.264-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "98a84beb63f6bf64cbe780e9288f6f02231f80be0eeb9179278651782753ceba"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.265/arugula-0.70.265-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e735f0cf01ab26a19a597adb0e8afb098df0dc052d34f475986785af677ad712"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.264/arugula-0.70.264-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ab3185c91343439c8979f87d984b32e59af73cdcc158cf0d109f64e3cf255bc1"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.265/arugula-0.70.265-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bb781746adc4b4514f8b520af2e00edf4309b35b334f9e536679e2f601c5b75c"
     end
   end
 
