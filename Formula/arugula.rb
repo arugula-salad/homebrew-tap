@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.285"
+  version "0.70.286"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.285/arugula-0.70.285-x86_64-apple-darwin.tar.gz"
-      sha256 "819eef5713d0baf0cd618f90d84ef2d9f9c9e91fb3d94e011309b52257083fb4"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-x86_64-apple-darwin.tar.gz"
+      sha256 "17be1fae8f87a583bf1c7465060b14a4602a7605a2109876255bfec1e1077101"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.285/arugula-0.70.285-aarch64-apple-darwin.tar.gz"
-      sha256 "875c2187acc7e5023845d4b81019f45e8e22721d5f12370772997b44ecb22daa"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-aarch64-apple-darwin.tar.gz"
+      sha256 "e2f41f238887b6c1998640f8a104b0fb7c47745c2f8cdbde965a82cf0ff6bc46"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.285/arugula-0.70.285-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2aef3aa7bf759b158d4aa69285bf958636dc4cdb89e36f629398ca120fcffb92"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1d5ad9d02fe34aa6fe2d8e2baef15d5b4f6023481200bd6d5415502ce713fdd7"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.285/arugula-0.70.285-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bfb31e6cf7792fe4b241aefc91aa82c427abfefc83c70be3ebdd76da04edcf45"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "08061531d065424f348ade471d58a9fd8def63781978fafa6080a2a548635b61"
     end
   end
 
