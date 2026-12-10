@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.286"
+  version "0.70.287"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-x86_64-apple-darwin.tar.gz"
-      sha256 "17be1fae8f87a583bf1c7465060b14a4602a7605a2109876255bfec1e1077101"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.287/arugula-0.70.287-x86_64-apple-darwin.tar.gz"
+      sha256 "13231e25910bd4d20847ec418b613cfca293a95f8fb4ebf8dfb8c1af878750b5"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-aarch64-apple-darwin.tar.gz"
-      sha256 "e2f41f238887b6c1998640f8a104b0fb7c47745c2f8cdbde965a82cf0ff6bc46"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.287/arugula-0.70.287-aarch64-apple-darwin.tar.gz"
+      sha256 "a2343898255b9757c669c4900d42dd861dc032c47dcbb27c793583086648013f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1d5ad9d02fe34aa6fe2d8e2baef15d5b4f6023481200bd6d5415502ce713fdd7"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.287/arugula-0.70.287-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "713c018329ef3b6574c154d55c83b1145d855b576f93b7660b39511d11b4692a"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.286/arugula-0.70.286-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "08061531d065424f348ade471d58a9fd8def63781978fafa6080a2a548635b61"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.287/arugula-0.70.287-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cfe39150890f96ed57c2fd6bcbe0077c0889a05c3078945d3114487fb09fbd22"
     end
   end
 
