@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.294"
+  version "0.70.295"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.294/arugula-0.70.294-x86_64-apple-darwin.tar.gz"
-      sha256 "ef1af7934fd3d3469c4fb4c7c5ae53043d4038343141957c1d5742db229027fe"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.295/arugula-0.70.295-x86_64-apple-darwin.tar.gz"
+      sha256 "33f087fa2a057d0973ba598edef67a13a05184cde4b69621fc8fd155a97f5a52"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.294/arugula-0.70.294-aarch64-apple-darwin.tar.gz"
-      sha256 "8efba0257215de0defe4bbce9f037dac18e6f7041cdcee777fbc38027c42a245"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.295/arugula-0.70.295-aarch64-apple-darwin.tar.gz"
+      sha256 "962acfc6ccebf2050d7b118e6eb30d979202e9872190bbfbc9fda46fe5d77587"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.294/arugula-0.70.294-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ba4a97a18fd6eb40896a809932b96e951fb3a66f38d23ee274a011e8753b203c"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.295/arugula-0.70.295-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6679b03de66e9b18b8d25179733631b13b75769254a9a31c570dcabb9f068306"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.294/arugula-0.70.294-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a35d4baa55a1df0eeab29ffcba2202d07640907e3c08f404541cbf3a5afd61a4"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.295/arugula-0.70.295-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e9d0520469c7b0ff43a1b1e2c601da04ba50bb512596b07247e5315ac5291152"
     end
   end
 
