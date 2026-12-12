@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.307"
+  version "0.70.308"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.307/arugula-0.70.307-x86_64-apple-darwin.tar.gz"
-      sha256 "0b90bde3a21d86feb14b531f34bfb54b9fa53f35f3210abe9cfb9602518830fd"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.308/arugula-0.70.308-x86_64-apple-darwin.tar.gz"
+      sha256 "1bdb26111971031da8e9f3f1fd8d7a31d07bbbb1899a6ef02d0827eff64b5009"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.307/arugula-0.70.307-aarch64-apple-darwin.tar.gz"
-      sha256 "3c5e6312c5d457c8e67764d24484ed3d69b3c159135ebcef7cf22f82e4d043a5"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.308/arugula-0.70.308-aarch64-apple-darwin.tar.gz"
+      sha256 "866ed3963f66bb1fd4c54faca002673607a2c5d4f425404ef99cb666fab9306d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.307/arugula-0.70.307-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8825174aa9df035fcbf7032716f62375eecb4316bb542039d8b009a9b6880a1b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.308/arugula-0.70.308-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "77ff3897cabb34fb8e5a94343c7230f2e97ab686b13c57ed4b7ef896f9a67726"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.307/arugula-0.70.307-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1cb5a26138e3baad0c133e21f4f141a65e45d32d684e9d224ebf83df12bf835b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.308/arugula-0.70.308-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "290fce688985b42772449281b81c544e17a999815599d634459395751940fbe8"
     end
   end
 
