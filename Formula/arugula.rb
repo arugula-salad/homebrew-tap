@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.322"
+  version "0.70.323"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.322/arugula-0.70.322-x86_64-apple-darwin.tar.gz"
-      sha256 "878d04930b177e00753e35135b119ff77f29340980b7d51f19a25e054ad02adb"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.323/arugula-0.70.323-x86_64-apple-darwin.tar.gz"
+      sha256 "2523145fb65cef38c2defbb3ee33e1409a4fba94e19a47ebd15dc77bda3542c9"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.322/arugula-0.70.322-aarch64-apple-darwin.tar.gz"
-      sha256 "8b22fc5b26fb162e8f9171c155f387bc46e9a98eb4e27a6eee5b50597f2ff9ad"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.323/arugula-0.70.323-aarch64-apple-darwin.tar.gz"
+      sha256 "1e78b6ec86fb2d665b76fbcbac1d71646af3d67a8cd0f0ae13a0419ab83fd25d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.322/arugula-0.70.322-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9142221dfa27d9221fdfc392919632f6b853d186c8c224505f75f795dc2a4f1b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.323/arugula-0.70.323-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7e9f4f4d13f3d06d6bdb0f1cfdeeba709de14fdfeea19aef2a7a096c8bed2c0d"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.322/arugula-0.70.322-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "027a80a920df9a24c89223c1c953c01530d36e6224ad1513f73e53908996c728"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.323/arugula-0.70.323-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e9ae27cae5336f457af53fb2689c2fcc307407303f5d2a126600ec9472a700b8"
     end
   end
 
