@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.342"
+  version "0.70.343"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.342/arugula-0.70.342-x86_64-apple-darwin.tar.gz"
-      sha256 "9eebe0057fd8d490314fc6f777f9fe216d94cf9f9a3e5bc3aa45b11f05ad8ad1"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.343/arugula-0.70.343-x86_64-apple-darwin.tar.gz"
+      sha256 "23bb787e69328a685e72f06720fd7b076f83aaa0a26c8c51ad4586ba61c43619"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.342/arugula-0.70.342-aarch64-apple-darwin.tar.gz"
-      sha256 "8f839e5e6d3331aeb478f3b1827b536c3c8a37b26a3c7956892b3eb7c2cce6f5"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.343/arugula-0.70.343-aarch64-apple-darwin.tar.gz"
+      sha256 "ffd4262bc51d52fa4b7afb7070f40fd4b08d3fcfc708e12f48a9b9547301705d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.342/arugula-0.70.342-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d59a900eb9b84b50bfbe05d75707eb1a47749b8fdc2695e2040ad3d534229ca9"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.343/arugula-0.70.343-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3f8cc0a5567f9264b9b561bca735a3675440777912997b2419cee15958383a1e"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.342/arugula-0.70.342-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5732b0d46271ffd255d7a1e8d8fda81455a4e28abd7ecd3bdb0b77d2d6920008"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.343/arugula-0.70.343-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0bde2c5398cc4aa92a803b44cf714e3420e8c82852cc40217a94d9f3a09e7343"
     end
   end
 
