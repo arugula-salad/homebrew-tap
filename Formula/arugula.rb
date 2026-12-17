@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.353"
+  version "0.70.354"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.353/arugula-0.70.353-x86_64-apple-darwin.tar.gz"
-      sha256 "f0a1f1675d35414338832cff3a4a33ba77b8210f3c12a8861a475b06c9c0997d"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.354/arugula-0.70.354-x86_64-apple-darwin.tar.gz"
+      sha256 "7b02e96366dd7c56af4e1976c957282b254b83cb6cd99143c5ff4a253d6fc589"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.353/arugula-0.70.353-aarch64-apple-darwin.tar.gz"
-      sha256 "45f86069ad8df012ca91ade8447ab49cbe5dc076d487c93152c787fd6b9c7f75"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.354/arugula-0.70.354-aarch64-apple-darwin.tar.gz"
+      sha256 "d3d1309511b7b9b608690ac31b3b21b9ecefae6a93a241e71b4bc22aee651f9f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.353/arugula-0.70.353-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3883e8b815c6bc24b45c55ecf29d0d5741c49a22c7bc35418ddeb04b9f0c9b41"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.354/arugula-0.70.354-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b40ca6daebaec4c572dc1b5ebef404c881fdc9c9299ac7ce5792d18c2ae28a9b"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.353/arugula-0.70.353-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "23b98943b6432a9c9406872afdd795c06ab7705f10044eb9675ba7197a96b14b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.354/arugula-0.70.354-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1e72a93dae59cd2e343a53bab1ebd214ac43f48478db604cbd07b01514321914"
     end
   end
 
