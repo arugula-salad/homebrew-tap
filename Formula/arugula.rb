@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.368"
+  version "0.70.369"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.368/arugula-0.70.368-x86_64-apple-darwin.tar.gz"
-      sha256 "f7afeef7bac7345902c2ce7ee4006a0f94bece559667db5753b54852de056d32"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.369/arugula-0.70.369-x86_64-apple-darwin.tar.gz"
+      sha256 "fb2b4763ce3eb1d013e59705dd081afb28d66c9069105c5f69d8504132829870"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.368/arugula-0.70.368-aarch64-apple-darwin.tar.gz"
-      sha256 "28ff58c13988a0e943608f96c1754dadeeaab614b5d2fdbebb6eb06cc514a2c6"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.369/arugula-0.70.369-aarch64-apple-darwin.tar.gz"
+      sha256 "31a1a097e39541c7388b2fa8ea679221504767110400bdda454d857bcd356ac8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.368/arugula-0.70.368-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d627c1ea765584c55e662232ea59fa2cf694f470106d8e60623d4256fbcd3135"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.369/arugula-0.70.369-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c69a3247e71c5a99d171e86e1503d2279d8a1e1c41255ddde9fdd778de7a63ec"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.368/arugula-0.70.368-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0e76c3849caf61fc04e8dad2811f0a0f77a44880f86bfb521dccc414ebceb1be"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.369/arugula-0.70.369-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d40da13585eb5378d58980749a31b1e945a71b077ff0e8b2ac1a20bba4e1df22"
     end
   end
 
