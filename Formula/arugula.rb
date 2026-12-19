@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.370"
+  version "0.70.371"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.370/arugula-0.70.370-x86_64-apple-darwin.tar.gz"
-      sha256 "60c7a2837ac0b684887d9d65f091267cb8c96505f2444889be0b3d10dde092dc"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.371/arugula-0.70.371-x86_64-apple-darwin.tar.gz"
+      sha256 "207915d4f09758e5da7828c212bdbf40e38922f2cfe03bf84e2c1f1c082bd07f"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.370/arugula-0.70.370-aarch64-apple-darwin.tar.gz"
-      sha256 "355f7133fe9038e62a8a6e2778e71dd0e38e0777141772bb8a743e1ae9096d43"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.371/arugula-0.70.371-aarch64-apple-darwin.tar.gz"
+      sha256 "4e1df5b93f831f01aed68b8e608f48ce897dab7c37f51dbf72956e773e6eea63"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.370/arugula-0.70.370-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a29cd5c5efe426a2a8c2afef647d106d176d86237d144cee26250e24aeb21218"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.371/arugula-0.70.371-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c21a2c1e4fb7f1ac5123e440b98deb538c31c03f758e7ea7333c7b7b8993d951"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.370/arugula-0.70.370-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a40a8221e77abd63ef4a450bf64f34d66940a85016283afcd2c54d914dbb7b89"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.371/arugula-0.70.371-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "72cf0b30917c5283b95debd05e4552b821edf3ffd8651e5271257ecdada1b3b7"
     end
   end
 
