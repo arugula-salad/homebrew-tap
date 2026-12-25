@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.376"
+  version "0.70.377"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.376/arugula-0.70.376-x86_64-apple-darwin.tar.gz"
-      sha256 "14e73adada95f03e75b3bac4a3d9c335df60f6956bb96b1b23d050ff1f0cb878"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.377/arugula-0.70.377-x86_64-apple-darwin.tar.gz"
+      sha256 "9da23b2f5a51608e85092707dfa305ea971e80c3493d3c65e5b534f212626953"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.376/arugula-0.70.376-aarch64-apple-darwin.tar.gz"
-      sha256 "81d119d77f2ea8c55566d306d95d478d64f4392308699e57566e994b55ea43be"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.377/arugula-0.70.377-aarch64-apple-darwin.tar.gz"
+      sha256 "69e550f28c3d6159ecdfd695c5989731f652874a27fe50ebdcb3c120801000d3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.376/arugula-0.70.376-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ad2241b9abda4756c787b50ba16f6f4704f422f915675af908a59b793f11736a"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.377/arugula-0.70.377-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "37c9244309f41580d28b3a3d483f239230badb50695227a16ddbc06b2d03d94a"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.376/arugula-0.70.376-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "35e76c55132237153e5c4ba4fafd6d15e7d6fa6ac52730b4a11897f9a88d8d8b"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.377/arugula-0.70.377-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "8728fe375c62b324c25a37e7ded07c90db6f81d75c2360dcab4de3fa5a1173e5"
     end
   end
 
