@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.395"
+  version "0.70.396"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.395/arugula-0.70.395-x86_64-apple-darwin.tar.gz"
-      sha256 "4eb6f51a41186bde03fa43b18d25a0c699aaaf413f1913ff10406d997974bfae"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.396/arugula-0.70.396-x86_64-apple-darwin.tar.gz"
+      sha256 "6adce62cedf2e2f224117b6a5d9c553764ba071fc776b5342b016fff8b36740d"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.395/arugula-0.70.395-aarch64-apple-darwin.tar.gz"
-      sha256 "efd3f4b271589d4f7badedbf5e20f08bea0904af1ce0b40fa829b47451a8f310"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.396/arugula-0.70.396-aarch64-apple-darwin.tar.gz"
+      sha256 "c93bc01d36b2eba594a2846ddfefb3f39ed64a7a8b94ce8247b64f48ceddc016"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.395/arugula-0.70.395-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e2e480169d5d69481169cae96df9880a37dab84b20c8b3b06b1c126a136b9c77"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.396/arugula-0.70.396-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "af1313d1a96365063b501d50d3ff5a02f52d826806182bec3d22a5c4e2133776"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.395/arugula-0.70.395-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c6a3d50057436d8b5a8d676aabade5b281ec9231b2531acb1ad26b5df4791386"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.396/arugula-0.70.396-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "07831814d71061269ea2fb4e9870ea66c990f05ffefaddb64222539172ea60d6"
     end
   end
 
