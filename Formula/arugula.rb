@@ -6,28 +6,28 @@
 class Arugula < Formula
   desc "Terminal multiplexer whose sessions outlive the window, the daemon and the reboot"
   homepage "https://arugula.io"
-  version "0.70.397"
+  version "0.70.398"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.397/arugula-0.70.397-x86_64-apple-darwin.tar.gz"
-      sha256 "4228d42382721bf066f57827d5339443973d46e5551787485cded62f598aeb42"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.398/arugula-0.70.398-x86_64-apple-darwin.tar.gz"
+      sha256 "6006a4a2d45f5e182d988bf21c883f7d7a8a7fbf2d1286bd297c97368b1b010f"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.397/arugula-0.70.397-aarch64-apple-darwin.tar.gz"
-      sha256 "7a1517be85d98a7f9975bfec94b53eed788cbf6c96aace69a8747e33b72dbe2e"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.398/arugula-0.70.398-aarch64-apple-darwin.tar.gz"
+      sha256 "d6b813bf316fab878b9ce615a29d826a806a5d50095825f1e00931b09138336e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.397/arugula-0.70.397-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e2acb1182a56cc36084d8cb2c133f80e6458d19febbbcb948ce348d20e69a6f4"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.398/arugula-0.70.398-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9543a09a604455642b2b998c10c5a43074c29a085041627559171630d459bcb9"
     end
     on_arm do
-      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.397/arugula-0.70.397-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "59a68f5fc5a342e502f362f528aa6728b0126dc60f11453c33c71f9c1149dec9"
+      url "https://github.com/arugula-salad/arugula/releases/download/v0.70.398/arugula-0.70.398-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2cf30d09ff8211b7268915cbbb3553f0ff8bc9bacc2862fac5af1dabac5f1d12"
     end
   end
 
